@@ -1,0 +1,49 @@
+.list {
+  display: grid;
+  gap: 16px;
+  list-style: none;
+}
+
+.item {
+  padding: 20px;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  background-color: #ffffff;
+}
+
+.heading {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.heading h2 {
+  color: #0f172a;
+  font-size: 1rem;
+  line-height: 1.5;
+}
+
+.heading p {
+  margin-top: 4px;
+  color: #64748b;
+  font-size: 0.875rem;
+}
+
+.details {
+  display: flex;
+  gap: 32px;
+  margin-top: 20px;
+}
+
+.details dt {
+  color: #64748b;
+  font-size: 0.75rem;
+}
+
+.details dd {
+  margin-top: 4px;
+  color: #0f172a;
+  font-size: 0.875rem;
+  font-weight: 600;
+}

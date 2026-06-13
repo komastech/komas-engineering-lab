@@ -1,0 +1,25 @@
+# OS and editor files
+.DS_Store
+._*
+Thumbs.db
+Desktop.ini
+.vscode/
+.idea/
+.history/
+*.iml
+*.code-workspace
+
+# Local assistant tooling
+.codex/
+.agents/
+.claude/
+
+# Local configuration and secrets
+.env*
+.npmrc
+*.pem
+*.key
+*.crt
+
+# Logs
+*.log

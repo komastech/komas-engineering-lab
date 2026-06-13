@@ -1,0 +1,29 @@
+.page {
+  min-height: 100vh;
+  background-color: #f8fafc;
+}
+
+.main {
+  width: min(100% - 32px, 900px);
+  margin: 0 auto;
+  padding: 64px 0;
+}
+
+.header {
+  margin-bottom: 32px;
+}
+
+.header p {
+  color: #2563eb;
+  font-size: 0.875rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+.header h1 {
+  margin-top: 8px;
+  color: #0f172a;
+  font-size: clamp(2rem, 5vw, 3rem);
+  line-height: 1.1;
+}
